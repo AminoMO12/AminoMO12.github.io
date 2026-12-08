@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amin Mohamed Amin</title>
+<meta name="claude:search" content="A personal portfolio website for a back-end .NET developer. Visitors read a short introduction, browse skills, internships and five software projects with GitHub links, and find contact details. White and near-black page with a signal-green band and an animated layered-architecture diagram, like a developer's personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, credible developer site shown to recruiters
+   IDEA a back-end request pipeline: every request passes through clean layers
+   PICTURE a layered architecture diagram (Client > API > Business > Data > SQL Server / AWS) with a request token travelling through it
+   COLOUR white ground, ink #0b0b10, signal green #00a862 band, mist #eafaf2; night #07130d
+   TYPE Space Grotesk 500/700 display + Inter text
+   LAYOUT laptop: name and intro across the top, diagram full width beneath; phone: name, diagram, links stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f5ee);--soft:light-dark(#4a4d57,#a9bdb2);--mist:light-dark(#eafaf2,#0d2018);--green:light-dark(#00a862,#20c97d);--deep:light-dark(#00804a,#5fe0a3);--line:light-dark(#d8e6de,#1e3a2c);--card:light-dark(#ffffff,#0a1a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,42px);text-wrap:balance}
+h3{font-size:20px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.sub{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.logo{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--green);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px}
+nav .links{display:flex;flex-wrap:wrap;gap:0 16px}
+nav .links a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
+nav .links a:hover{color:var(--deep)}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i>AM</i>Amin Mohamed</a>
+  <div class="links"><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.hero h1{font-size:clamp(44px,7vw,84px)}
+.role{font:500 clamp(19px,2.2vw,24px)/1.3 "Space Grotesk",sans-serif;color:var(--deep);margin:14px 0 0}
+.intro{font-size:17px;margin:0 0 18px;max-width:62ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--green)}
+.btn:focus-visible,nav a:focus-visible,.pj a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.pipe{margin-top:clamp(28px,4vw,48px);background:var(--green);color:#fff}
+.pipe .wrap{padding:clamp(20px,3vw,36px) max(5vw,16px) 18px}
+.fig{position:relative;height:192px}
+@media(max-width:620px){.fig{height:300px}}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;font-size:14px;color:#eafff3;padding-top:10px;border-top:1px solid rgba(255,255,255,.35)}
+@media(max-width:860px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header id="top" class="band hero"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Amin Mohamed Amin</h1>
+      <p class="role">Back-End .NET Developer · C# · ASP.NET Core · SQL Server · AWS</p>
+    </div>
+    <div>
+      <p class="intro">I build clean, layered back-end systems with ASP.NET Core, Entity Framework Core and SQL Server. I completed the .NET Back-End Diploma at Route Academy and an AWS Cloud Operations internship at Netpoint, and I am a fourth-year Computer Science student at the British University in Egypt.</p>
+      <div class="cta">
+        <a class="btn main" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/AminoMO12"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/aminmohamed-55b385352"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</div></header>
+<section class="pipe" aria-label="How I build back-end systems"><div class="wrap">
+  <div class="fig"><svg id="arch" role="img" aria-label="Diagram: a request travels from the client through the API, business logic and data access layers to SQL Server, with AWS cloud services alongside"></svg></div>
+  <div class="cap"><span>How I structure back-end systems: every request passes through clean, separate layers.</span><span>N-Tier · Dependency Injection · EF Core · Serverless on AWS</span></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.sk{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--card)}
+.sk h3{font-size:18px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sk h3 b{width:10px;height:10px;border-radius:50%;background:var(--green);flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-size:14px;padding:4px 10px;border-radius:999px;background:var(--mist);white-space:nowrap}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 32px}
+.head p{margin:0;max-width:52ch}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <div class="head"><h2>Technical skills</h2><p class="sub">Focused on .NET back-end development, with hands-on cloud and data experience.</p></div>
+  <div class="skills" id="skillGrid"></div>
+</div></section>
+
+<style>
+.xp{background:var(--mist)}
+.tl{margin-top:28px;display:grid;gap:16px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:22px 24px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.when{font:500 15px "Space Grotesk",sans-serif;color:var(--deep);white-space:nowrap}
+.job h3{margin-bottom:2px}
+.job .org{font-weight:600;color:var(--soft);margin:0 0 8px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:3px 0}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="band xp"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl" id="jobs"></div>
+</div></section>
+
+<style>
+.pjs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.pj{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.pj.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.art{background:var(--mist);height:170px;position:relative}
+.pj.wide .art{height:auto;min-height:260px}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.pb{padding:22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.kind{font-size:14px;font-weight:600;color:var(--deep)}
+.pb p{margin:0}
+.pb ul{margin:0;padding-left:20px}
+.pb li{margin:3px 0}
+.pb .tags{margin-top:auto;padding-top:6px}
+.gh{align-self:flex-start;font-weight:600;text-decoration:none;border-bottom:2px solid var(--green);padding:6px 0 2px;min-height:32px}
+@media(max-width:860px){.pjs{grid-template-columns:minmax(0,1fr)}.pj.wide{grid-template-columns:minmax(0,1fr)}.pj.wide .art{min-height:200px}}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <div class="head"><h2>Projects</h2><p class="sub">From .NET MVC and serverless AWS to data warehousing and machine learning.</p></div>
+  <div class="pjs" id="pjs"></div>
+</div></section>
+
+<style>
+.edu{background:var(--mist)}
+.eg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.ec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.ec h3{font-size:18px}
+.ec p{margin:6px 0 0}
+@media(max-width:700px){.eg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education" class="band edu"><div class="wrap">
+  <h2>Education &amp; certifications</h2>
+  <div class="eg">
+    <div class="ec"><span class="when">2026</span><h3>Diploma in Back-End Development (ASP.NET Core &amp; C#)</h3><p class="sub">Route Academy. C#, OOP, SQL Server, Entity Framework Core, LINQ and ASP.NET Core MVC.</p></div>
+    <div class="ec"><span class="when">2023 – 2027 (expected)</span><h3>B.Sc. Computer Science</h3><p class="sub">British University in Egypt (BUE), fourth year. Data structures and algorithms, database systems, operating systems, networks, AI.</p></div>
+    <div class="ec"><span class="when">Sep 2025</span><h3>Cybersecurity Scholarship Program (72 hours)</h3><p class="sub">National Telecommunication Institute (NTI). Network security and security best practices.</p></div>
+    <div class="ec"><span class="when">2025</span><h3>AI Ambassadors Program, 6th cohort</h3><p class="sub">National Telecommunication Institute (NTI). Artificial intelligence fundamentals.</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+footer h2{font-size:clamp(32px,4.5vw,48px)}
+footer p{margin:12px 0 0;opacity:.8;max-width:46ch}
+.ct{display:grid;gap:10px}
+.ct a,.ct div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent);text-decoration:none;flex-wrap:wrap}
+.ct span{opacity:.7}
+.ct b{font-weight:600;overflow-wrap:anywhere}
+.ct a:hover b{color:var(--green)}
+.fine{grid-column:1/-1;font-size:14px;opacity:.6}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact" class="band"><div class="wrap">
+  <div><h2>Let's work together</h2><p>I'm looking for a Junior Back-End or .NET Developer role. I'm happy to talk about any of my projects.</p></div>
+  <div class="ct">
+    <a href="mailto:aminmohamedmody@gmail.com"><span>Email</span><b>aminmohamedmody@gmail.com</b></a>
+    <a href="tel:+201060744899"><span>Phone</span><b>+20 106 074 4899</b></a>
+    <a href="https://linkedin.com/in/aminmohamed-55b385352"><span>LinkedIn</span><b>linkedin.com/in/aminmohamed-55b385352</b></a>
+    <a href="https://github.com/AminoMO12"><span>GitHub</span><b>github.com/AminoMO12</b></a>
+    <div><span>Location</span><b>Cairo, Egypt</b></div>
+  </div>
+  <div class="fine">© 2026 Amin Mohamed Amin</div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tags=a=>'<div class="tags">'+a.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>';
+
+const skills=[
+ ['Back-end',['C#','.NET 9','ASP.NET Core MVC','Entity Framework Core','LINQ','Razor','RESTful APIs']],
+ ['Databases & data',['SQL Server','T-SQL','PostgreSQL','MySQL','MongoDB','Prisma ORM','SSIS (ETL)','Star schema']],
+ ['Cloud (AWS)',['Lambda','API Gateway','S3','SQS','SNS','EventBridge','IAM','Secrets Manager','CloudWatch']],
+ ['Architecture',['OOP','N-Tier','MVC','Dependency Injection','Design patterns','JWT','RBAC']],
+ ['Other languages',['Java','C++','Python','JavaScript','React','Node.js','Express.js']],
+ ['Testing & tools',['Integration tests','k6 load testing','Git','GitHub','Docker','Visual Studio','VS Code']]
+];
+document.getElementById('skillGrid').innerHTML=skills.map(([h,t])=>'<div class="sk"><h3><b></b>'+esc(h)+'</h3>'+tags(t)+'</div>').join('');
+
+const jobs=[
+ ['Jul 2026 – Aug 2026','AWS Cloud Operations Intern','Netpoint',['Hands-on internship working with core AWS services for compute, storage, networking and identity management.','Practiced deploying, monitoring and maintaining cloud resources following AWS operational and security best practices.','Worked with the operations team on day-to-day cloud tasks and troubleshooting.']],
+ ['Aug 2025','IT Intern, Software & Business Analysis','Banque Misr',['Analyzed system workflows, gathered requirements and translated business needs into technical solutions.','Gained exposure to software development and database fundamentals in an enterprise banking environment.']],
+ ['Jul 2025','Summer Intern, Banking Operations','Banque Misr, Nozha Branch',['Learned daily branch operations and built teamwork and communication skills in a corporate setting.']]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([w,t,o,b])=>'<div class="job"><div class="when">'+esc(w)+'</div><div><h3>'+esc(t)+'</h3><p class="org">'+esc(o)+'</p><ul>'+b.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div></div>').join('');
+
+/* small one-ink artworks for each project */
+const G='var(--green)',I='var(--ink)';
+const arts={
+ gym:`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet"><g fill="none" stroke="${I}" stroke-width="3">
+  <rect x="40" y="40" width="96" height="180" rx="12"/><rect x="152" y="40" width="96" height="180" rx="12"/><rect x="264" y="40" width="96" height="180" rx="12"/></g>
+  <g font-family="Space Grotesk,sans-serif" font-size="16" font-weight="700" fill="${I}" text-anchor="middle"><text x="88" y="70">PL</text><text x="200" y="70">BLL</text><text x="312" y="70">DAL</text></g>
+  <g fill="${G}"><rect x="58" y="92" width="60" height="12" rx="4"/><rect x="58" y="114" width="44" height="12" rx="4"/><rect x="170" y="92" width="60" height="12" rx="4"/><rect x="282" y="92" width="60" height="12" rx="4"/><rect x="282" y="114" width="52" height="12" rx="4"/><rect x="282" y="136" width="36" height="12" rx="4"/></g>
+  <g stroke="${G}" stroke-width="3"><path d="M136 160h16M248 160h16"/></g><g fill="${G}"><path d="M152 160l-8-5v10zM264 160l-8-5v10z"/></g></svg>`,
+ cloud:`<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid meet"><path d="M110 120a38 38 0 0 1 10-74 52 52 0 0 1 98-10 42 42 0 0 1 72 30 30 30 0 0 1-8 54z" fill="${G}"/>
+  <g fill="none" stroke="${I}" stroke-width="3"><rect x="40" y="160" width="80" height="40" rx="8"/><rect x="160" y="160" width="80" height="40" rx="8"/><rect x="280" y="160" width="80" height="40" rx="8"/><path d="M80 160v-22h240v22M200 138v22"/></g>
+  <g font-family="Space Grotesk,sans-serif" font-size="14" font-weight="700" fill="${I}" text-anchor="middle"><text x="80" y="185">Lambda</text><text x="200" y="185">S3</text><text x="320" y="185">SQS</text></g>
+  <text x="200" y="92" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="20" font-weight="700" fill="#fff">AWS</text></svg>`,
+ dw:`<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid meet"><g stroke="${I}" stroke-width="3"><path d="M200 110L90 50M200 110L310 50M200 110L90 170M200 110L310 170"/></g>
+  <g fill="${G}"><circle cx="90" cy="50" r="10"/><circle cx="310" cy="50" r="10"/><circle cx="90" cy="170" r="10"/><circle cx="310" cy="170" r="10"/></g><rect x="160" y="86" width="80" height="48" rx="8" fill="${I}"/>
+  <text x="200" y="115" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="14" font-weight="700" fill="var(--bg)">Fact</text>
+  <g fill="${G}" opacity=".55"><circle cx="40" cy="110" r="5"/><circle cx="52" cy="98" r="5"/><circle cx="58" cy="120" r="5"/><circle cx="348" cy="100" r="5"/><circle cx="356" cy="118" r="5"/><circle cx="340" cy="124" r="5"/></g></svg>`,
+ hotel:`<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid meet"><rect x="130" y="40" width="140" height="160" rx="6" fill="none" stroke="${I}" stroke-width="3"/>
+  <g fill="${G}">${[0,1,2].map(r=>[0,1,2].map(c=>`<rect x="${148+c*40}" y="${58+r*36}" width="24" height="20" rx="3"/>`).join('')).join('')}</g><rect x="186" y="166" width="28" height="34" fill="${I}"/><path d="M60 200h280" stroke="${I}" stroke-width="3"/></svg>`,
+ supply:`<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid meet"><g fill="none" stroke="${I}" stroke-width="3"><rect x="60" y="90" width="150" height="70" rx="6"/><path d="M210 110h60l30 28v22h-90z"/></g>
+  <g fill="${G}"><rect x="80" y="104" width="34" height="34" rx="3"/><rect x="122" y="104" width="34" height="34" rx="3"/><rect x="164" y="104" width="34" height="34" rx="3" opacity=".5"/></g><g fill="${I}"><circle cx="100" cy="168" r="14"/><circle cx="260" cy="168" r="14"/></g><path d="M40 182h330" stroke="${I}" stroke-width="3"/></svg>`
+};
+
+const pjs=[
+ {k:'gym',wide:1,kind:'Route Academy project · .NET',t:'Gym Management System',url:'https://github.com/AminoMO12/GymMangmentMVC1',
+  d:'A web application for managing gym membership plans, built with ASP.NET Core MVC on .NET 9.',
+  b:['Structured as a 3-tier N-Layer solution: Presentation, Business Logic and Data Access.','SQL Server database designed with EF Core Code-First, Fluent API configurations and migrations, with check constraints, decimal precision and default values.','Controllers use asynchronous LINQ queries and constructor-based Dependency Injection.','Responsive Razor views with Tag Helpers, Bootstrap and custom CSS.'],
+  s:['C#','.NET 9','ASP.NET Core MVC','EF Core','SQL Server','Razor','Bootstrap']},
+ {k:'cloud',kind:'Cloud computing · team of 3',t:'Campus Events Calendar',url:'https://github.com/Mahmoudmaged2005/Campus-Event',
+  d:'A serverless platform where organizers submit events, admins approve them and students browse, save and get reminders.',
+  b:['Backend on AWS Lambda behind API Gateway, React frontend on S3, AWS emulated locally with Floci.','I owned the student calendar and the database: a 12-model PostgreSQL schema with Prisma, plus the Open-Meteo weather API.','Secured with session tokens, RBAC, Zod validation, rate limiting and Secrets Manager; 100+ integration tests and k6 load tests.'],
+  s:['AWS Lambda','API Gateway','S3','SQS','SNS','PostgreSQL','Node.js','React']},
+ {k:'dw',kind:'Data warehousing & mining · team of 3',t:'Used Cars Data Warehouse',url:'https://github.com/AminoMO12/Car_Used_Data_mining',
+  d:'A SQL Server data warehouse of 47,362 used-car listings from two countries, followed by data mining.',
+  b:['Star schema loaded through an SSIS ETL pipeline; sources cleaned and harmonized with Python and pandas.','I led the clustering: compared K-Means and AGNES on 47,185 cars and chose K-Means with k = 3 (silhouette 0.39).'],
+  s:['SQL Server','SSIS','Star schema','Python','pandas','scikit-learn']},
+ {k:'hotel',kind:'Full web platform',t:'Roomify – Hotel Management',url:'https://github.com/omayrali/Roomify',
+  d:'A multi-role hotel booking platform with portals for customers, managers and admins.',
+  b:['JWT and Google OAuth authentication with role-based access control.','Booking engine, hotel onboarding workflow and automated email notifications.'],
+  s:['Node.js','Express','MongoDB','JWT','React 19']},
+ {k:'supply',kind:'Desktop application',t:'Supply Chain Management System',url:'',
+  d:'A desktop system for items, shipments, warehouse operations and retailer delivery across multiple user roles.',
+  b:['Five design patterns (Factory, Strategy, State, Command, Observer) in an MVC architecture.','Role-based login, audit logging and live shipment status tracking.'],
+  s:['Java','Java Swing','MySQL','Design patterns']}
+];
+document.getElementById('pjs').innerHTML=pjs.map(p=>'<article class="pj'+(p.wide?' wide':'')+'"><div class="art">'+arts[p.k]+'</div><div class="pb"><span class="kind">'+esc(p.kind)+'</span><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p><ul>'+p.b.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+tags(p.s)+(p.url?'<a class="gh" href="'+esc(p.url)+'">View on GitHub →</a>':'')+'</div></article>').join('');
+
+/* architecture diagram */
+const s=document.getElementById('arch');
+const layers=[['Client','Browser / React'],['API','ASP.NET Core · Lambda'],['Business logic','Services · DI'],['Data access','EF Core · Prisma'],['Database','SQL Server · PostgreSQL']];
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight,narrow=W<620;
+  let o='';
+  if(!narrow){
+    const bh=96,gap=26,n=layers.length,bw=(W-gap*(n-1))/n,y=4;
+    layers.forEach(([a,b],i)=>{const x=i*(bw+gap);
+      o+=`<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="14" fill="${i==4?'#0b0b10':'#fff'}"/>`;
+      o+=`<text x="${x+16}" y="${y+34}" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="${bw<150?15:18}" fill="${i==4?'#fff':'#0b0b10'}">${a}</text>`;
+      o+=`<text x="${x+16}" y="${y+58}" font-family="Inter,sans-serif" font-size="13" fill="${i==4?'#b8ffd9':'#00804a'}">${b}</text>`;
+      if(i<n-1)o+=`<path d="M${x+bw+4} ${y+bh/2}h${gap-10}" stroke="#fff" stroke-width="3"/><path d="M${x+bw+gap-2} ${y+bh/2}l-8-5v10z" fill="#fff"/>`;
+    });
+    const cy=y+bh+30,ch=H-cy-4;
+    o+=`<rect x="${bw+gap}" y="${cy}" width="${W-(bw+gap)}" height="${ch}" rx="14" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"/>`;
+    o+=`<text x="${bw+gap+18}" y="${cy+36}" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="17" fill="#fff">AWS cloud</text>`;
+    const svc=['Lambda','API Gateway','S3','SQS','SNS','EventBridge','CloudWatch'];let sx=bw+gap+130,sy=cy+16;
+    svc.forEach(t=>{const w=t.length*8+24;if(sx+w>W-12){sx=bw+gap+130;sy+=36}if(sy+28<cy+ch){o+=`<rect x="${sx}" y="${sy}" width="${w}" height="28" rx="14" fill="rgba(255,255,255,.18)"/><text x="${sx+w/2}" y="${sy+19}" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#fff">${t}</text>`}sx+=w+8});
+    o+=`<circle id="tok" r="9" fill="#ffe14d" stroke="#0b0b10" stroke-width="2"><animateMotion dur="5s" repeatCount="indefinite" path="M${bw*.5} ${y+bh+15}H${W-bw*.5}"/></circle>`;
+  }else{
+    const n=layers.length,gap=10,bh=(H-gap*(n-1))/n;
+    layers.forEach(([a,b],i)=>{const y=i*(bh+gap);
+      o+=`<rect x="0" y="${y}" width="${W}" height="${bh}" rx="10" fill="${i==4?'#0b0b10':'#fff'}"/>`;
+      o+=`<text x="16" y="${y+bh/2+6}" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="16" fill="${i==4?'#fff':'#0b0b10'}">${a}</text>`;
+      if(W>340)o+=`<text x="${W-14}" y="${y+bh/2+5}" text-anchor="end" font-family="Inter,sans-serif" font-size="13" fill="${i==4?'#b8ffd9':'#00804a'}">${b}</text>`;
+    });
+  }
+  s.innerHTML=o;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){const t=s.querySelector('#tok');if(t)t.remove()}
+};
+const archRO=new ResizeObserver(draw);archRO.observe(s);
+}
+</script>
+</body>
+</html>
